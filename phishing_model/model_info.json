@@ -1,0 +1,71 @@
+{
+  "threshold": 0.5061854773101114,
+  "test_metrics": {
+    "accuracy": 0.9780836089898041,
+    "precision": 0.9670698924731183,
+    "recall": 0.9757673090649536,
+    "f1": 0.971399133091736,
+    "n": 73461,
+    "roc_auc": 0.9963709638720021,
+    "pr_auc": 0.9941864917594727
+  },
+  "test_metrics_by_source": {
+    "PhiUSIIL": {
+      "accuracy": 0.9874144102085278,
+      "precision": 0.9999596936719065,
+      "recall": 0.9746218817521116,
+      "f1": 0.9871282204317119,
+      "n": 51408,
+      "roc_auc": 0.9992944175267254,
+      "pr_auc": 0.9994982981018443
+    },
+    "URL-Phish": {
+      "accuracy": 0.956332471772548,
+      "precision": 0.7313691507798961,
+      "recall": 0.9871345029239766,
+      "f1": 0.8402190144350423,
+      "n": 22053,
+      "roc_auc": 0.9933498537211485,
+      "pr_auc": 0.9495989800571617
+    }
+  },
+  "cross_dataset_metrics": {
+    "URL-Phish->PhiUSIIL": {
+      "accuracy": 0.7568541537679986,
+      "precision": 1.0,
+      "recall": 0.27519954569833105,
+      "f1": 0.4316180108857001,
+      "n": 188973,
+      "roc_auc": 0.6073356839067303,
+      "pr_auc": 0.6289003893887967
+    },
+    "PhiUSIIL->URL-Phish": {
+      "accuracy": 0.10732906833185385,
+      "precision": 0.06595401586911716,
+      "recall": 0.9962897241490563,
+      "f1": 0.12371794871794872,
+      "n": 98007,
+      "roc_auc": 0.5783971079927159,
+      "pr_auc": 0.07409928251018465
+    }
+  },
+  "dataset_size": {
+    "total": 340673,
+    "train": 211540,
+    "val": 55672,
+    "test": 73461
+  },
+  "label_convention": "1 = phishing, 0 = legitimate",
+  "model": {
+    "n_estimators": 200,
+    "min_samples_leaf": 2,
+    "tfidf": "char 3-5 grams, 5000 features"
+  },
+  "versions": {
+    "python": "3.13.18",
+    "scikit_learn": "1.6.1",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3"
+  },
+  "seed": 42
+}
